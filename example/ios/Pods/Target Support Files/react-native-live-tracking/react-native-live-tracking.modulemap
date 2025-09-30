@@ -1,0 +1,6 @@
+module react_native_live_tracking {
+  umbrella header "react-native-live-tracking-umbrella.h"
+
+  export *
+  module * { export * }
+}

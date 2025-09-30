@@ -1,0 +1,28 @@
+{
+  "name": "react-native-live-tracking",
+  "version": "1.0.6",
+  "summary": "Background live tracking for React Native",
+  "description": "A cross-platform React Native module for background location tracking with distance filters and interval options.",
+  "homepage": "https://github.com/azranazwer/react-native-live-tracking",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Azran Azwer": "azranmam@gmail.com"
+  },
+  "platforms": {
+    "ios": "15.1"
+  },
+  "source": {
+    "git": "https://github.com/azranazwer/react-native-live-tracking.git",
+    "tag": "1.0.6"
+  },
+  "source_files": "ios/**/*.{h,m,swift}",
+  "swift_versions": "5.0",
+  "requires_arc": true,
+  "dependencies": {
+    "React-Core": []
+  },
+  "swift_version": "5.0"
+}
