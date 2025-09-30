@@ -1,0 +1,38 @@
+{
+  "name": "react-native-live-tracking",
+  "version": "1.0.6",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AzranAzwer/react-native-live-tracking.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "location",
+    "background",
+    "distance",
+    "tracking"
+  ],
+  "devDependencies": {
+    "@react-native-community/geolocation": "^3.4.0",
+    "@types/react": "^19.1.13",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.9.2"
+  },
+  "peerDependencies": {
+    "react-native": "0.80.1",
+    "@react-native-community/geolocation": "^3.4.0"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "lib",
+    "ios",
+    "android",
+    "README.md",
+    "LICENSE"
+  ]
+}

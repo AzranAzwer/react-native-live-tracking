@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "outDir": "lib",
+    "rootDir": "src",
+    "target": "esnext",
+    "module": "commonjs",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+     "jsx": "react-jsx",
+    "strict": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "lib", "example"]
+}
