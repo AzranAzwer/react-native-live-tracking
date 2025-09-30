@@ -40,12 +40,6 @@ cd ios && pod install && cd ..
 Simple example that shows how to start/stop tracking and read the last location:
 
 ```bash
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
 import React from 'react';
 import {
   View,
